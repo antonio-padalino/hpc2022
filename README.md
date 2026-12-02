@@ -1,5 +1,7 @@
 # Parallel Support Vector Machines - hpc2022 final project
 
+> 📦 **Archived.** Final project for the High Performance Computing course (MSc in Data Science, University of Trento, 2022). Kept for reference; not maintained.
+
 Support Vector Machines are a popular machine learning algorithm for classification, aimed at finding a hyperplane that
 separates the given data points into classes while maximizing the margin between the hyperplane and the closest data
 points, called Support Vectors. When the data is not linearly separable, the algorithm can be extended to use kernels to
